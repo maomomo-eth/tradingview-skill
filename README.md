@@ -39,17 +39,17 @@ sudo apt install -y git python3 python3-venv
 克隆 TradingView SDK 和本 skill：
 
 ```bash
-mkdir -p ~/openclaw-skills
-cd ~/openclaw-skills
+mkdir -p ~/dev/skill
+cd ~/dev/skill
 
 git clone https://github.com/maomomo-eth/TradingView-SDK.git
-git clone https://github.com/<你的用户名>/tradingview-skill.git
+git clone https://github.com/maomomo-eth/tradingview-skill.git
 ```
 
 测试 CLI：
 
 ```bash
-cd ~/openclaw-skills/tradingview-skill
+cd ~/dev/skill/tradingview-skill
 python3 scripts/tradingview_cli.py field-groups --compact
 ```
 
@@ -79,7 +79,7 @@ CLI 默认从以下位置加载 SDK：
 如果你的 SDK 不在这些位置，设置环境变量：
 
 ```bash
-export TRADINGVIEW_SDK_PYTHON="$HOME/openclaw-skills/TradingView-SDK/python"
+export TRADINGVIEW_SDK_PYTHON="$HOME/dev/skill/TradingView-SDK/python"
 ```
 
 ## 代理
@@ -103,13 +103,13 @@ python3 scripts/tradingview_cli.py --proxy http://127.0.0.1:7890 quote NASDAQ:AA
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -a ~/openclaw-skills/tradingview-skill ~/.codex/skills/
+cp -a ~/dev/skill/tradingview-skill ~/.codex/skills/
 ```
 
 如果 skill 目录和 TradingView SDK 不在同一个父目录，请在运行环境中设置：
 
 ```bash
-export TRADINGVIEW_SDK_PYTHON="$HOME/openclaw-skills/TradingView-SDK/python"
+export TRADINGVIEW_SDK_PYTHON="$HOME/dev/skill/TradingView-SDK/python"
 ```
 
 更多部署、验证和发布步骤见 [DEPLOY.md](DEPLOY.md)。

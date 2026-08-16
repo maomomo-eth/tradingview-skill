@@ -37,17 +37,17 @@ sudo apt install -y git python3 python3-venv
 推荐把 TradingView SDK 和本 skill 放在同一个父目录下：
 
 ```bash
-mkdir -p ~/openclaw-skills
-cd ~/openclaw-skills
+mkdir -p ~/dev/skill
+cd ~/dev/skill
 
 git clone https://github.com/maomomo-eth/TradingView-SDK.git
-git clone https://github.com/<你的用户名>/tradingview-skill.git
+git clone https://github.com/maomomo-eth/tradingview-skill.git
 ```
 
 推荐目录：
 
 ```text
-~/openclaw-skills/
+~/dev/skill/
   TradingView-SDK/
     python/
   tradingview-skill/
@@ -68,13 +68,13 @@ git clone https://github.com/<你的用户名>/tradingview-skill.git
 如果 SDK 放在其他目录，设置环境变量：
 
 ```bash
-export TRADINGVIEW_SDK_PYTHON="$HOME/openclaw-skills/TradingView-SDK/python"
+export TRADINGVIEW_SDK_PYTHON="$HOME/dev/skill/TradingView-SDK/python"
 ```
 
 需要长期生效时写入 `~/.bashrc`：
 
 ```bash
-echo 'export TRADINGVIEW_SDK_PYTHON="$HOME/openclaw-skills/TradingView-SDK/python"' >> ~/.bashrc
+echo 'export TRADINGVIEW_SDK_PYTHON="$HOME/dev/skill/TradingView-SDK/python"' >> ~/.bashrc
 source ~/.bashrc
 ```
 
@@ -83,7 +83,7 @@ source ~/.bashrc
 进入 skill 目录：
 
 ```bash
-cd ~/openclaw-skills/tradingview-skill
+cd ~/dev/skill/tradingview-skill
 ```
 
 验证 CLI 能加载 SDK：
@@ -114,13 +114,13 @@ python3 scripts/tradingview_cli.py scan america NASDAQ:AAPL,NASDAQ:MSFT --fields
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -a ~/openclaw-skills/tradingview-skill ~/.codex/skills/
+cp -a ~/dev/skill/tradingview-skill ~/.codex/skills/
 ```
 
 如果 OpenClaw/Codex 的运行环境不会读取当前 shell 的环境变量，请在它的启动脚本或服务配置里设置：
 
 ```bash
-export TRADINGVIEW_SDK_PYTHON="$HOME/openclaw-skills/TradingView-SDK/python"
+export TRADINGVIEW_SDK_PYTHON="$HOME/dev/skill/TradingView-SDK/python"
 ```
 
 ## 代理和超时
