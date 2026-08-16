@@ -1,4 +1,4 @@
 interface:
-  display_name: "OpenClaw TradingView"
+  display_name: "TradingView Skill"
   short_description: "查询 TradingView 标的、报价、扫描和技术评级"
-  default_prompt: "使用 $openclaw-tradingview 搜索标的，并查询 TradingView scanner 报价或技术评级。"
+  default_prompt: "使用 $tradingview-skill 搜索标的，并查询 TradingView scanner 报价或技术评级。"

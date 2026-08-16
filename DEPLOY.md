@@ -1,11 +1,11 @@
-# OpenClaw TradingView Skill Ubuntu 部署文档
+# TradingView Skill Ubuntu 部署文档
 
 本文档面向 Ubuntu 服务器或 Ubuntu 桌面环境。Windows/PowerShell 仅作为兼容补充，不作为主部署路径。
 
 ## 目录结构
 
 ```text
-openclaw-tradingview/
+tradingview-skill/
   SKILL.md
   README.md
   DEPLOY.md
@@ -41,7 +41,7 @@ mkdir -p ~/openclaw-skills
 cd ~/openclaw-skills
 
 git clone https://github.com/maomomo-eth/TradingView-SDK.git
-git clone https://github.com/<你的用户名>/openclaw-tradingview.git
+git clone https://github.com/<你的用户名>/tradingview-skill.git
 ```
 
 推荐目录：
@@ -50,7 +50,7 @@ git clone https://github.com/<你的用户名>/openclaw-tradingview.git
 ~/openclaw-skills/
   TradingView-SDK/
     python/
-  openclaw-tradingview/
+  tradingview-skill/
     SKILL.md
 ```
 
@@ -83,7 +83,7 @@ source ~/.bashrc
 进入 skill 目录：
 
 ```bash
-cd ~/openclaw-skills/openclaw-tradingview
+cd ~/openclaw-skills/tradingview-skill
 ```
 
 验证 CLI 能加载 SDK：
@@ -114,7 +114,7 @@ python3 scripts/tradingview_cli.py scan america NASDAQ:AAPL,NASDAQ:MSFT --fields
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -a ~/openclaw-skills/openclaw-tradingview ~/.codex/skills/
+cp -a ~/openclaw-skills/tradingview-skill ~/.codex/skills/
 ```
 
 如果 OpenClaw/Codex 的运行环境不会读取当前 shell 的环境变量，请在它的启动脚本或服务配置里设置：

@@ -1,9 +1,9 @@
 ---
-name: openclaw-tradingview
+name: tradingview-skill
 description: 使用 maomomo-eth/TradingView-SDK 的 Python SDK 查询 TradingView 非官方前端 scanner 接口。适用于 OpenClaw/Codex 需要搜索 TradingView 标的、解析 BINANCE:BTCUSDT 或 NASDAQ:AAPL 这类 full_name、获取报价/详情/表现/技术评级、批量扫描市场、查看常用 scanner 字段，或在代理环境下诊断 TradingView 标的数据。
 ---
 
-# OpenClaw TradingView
+# TradingView Skill
 
 ## 概览
 

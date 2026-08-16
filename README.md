@@ -1,4 +1,4 @@
-# OpenClaw TradingView Skill
+# TradingView Skill
 
 这是一个面向 OpenClaw/Codex 的 TradingView 查询 skill，使用 [maomomo-eth/TradingView-SDK](https://github.com/maomomo-eth/TradingView-SDK) 的 Python SDK 查询 TradingView 非官方前端 scanner 接口。
 
@@ -15,7 +15,7 @@
 ## 目录结构
 
 ```text
-openclaw-tradingview/
+tradingview-skill/
   SKILL.md
   README.md
   DEPLOY.md
@@ -43,13 +43,13 @@ mkdir -p ~/openclaw-skills
 cd ~/openclaw-skills
 
 git clone https://github.com/maomomo-eth/TradingView-SDK.git
-git clone https://github.com/<你的用户名>/openclaw-tradingview.git
+git clone https://github.com/<你的用户名>/tradingview-skill.git
 ```
 
 测试 CLI：
 
 ```bash
-cd ~/openclaw-skills/openclaw-tradingview
+cd ~/openclaw-skills/tradingview-skill
 python3 scripts/tradingview_cli.py field-groups --compact
 ```
 
@@ -99,11 +99,11 @@ python3 scripts/tradingview_cli.py --proxy http://127.0.0.1:7890 quote NASDAQ:AA
 
 ## 安装到 OpenClaw/Codex
 
-把整个 `openclaw-tradingview` 目录放到 OpenClaw/Codex 可发现的 skills 目录。例如：
+把整个 `tradingview-skill` 目录放到 OpenClaw/Codex 可发现的 skills 目录。例如：
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -a ~/openclaw-skills/openclaw-tradingview ~/.codex/skills/
+cp -a ~/openclaw-skills/tradingview-skill ~/.codex/skills/
 ```
 
 如果 skill 目录和 TradingView SDK 不在同一个父目录，请在运行环境中设置：

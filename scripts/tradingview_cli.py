@@ -272,7 +272,7 @@ def add_fields_options(parser: argparse.ArgumentParser, allow_group: bool = True
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="OpenClaw TradingView skill 使用的 TradingView scanner CLI。")
+    parser = argparse.ArgumentParser(description="TradingView Skill 使用的 TradingView scanner CLI。")
     add_global_options(parser)
     subparsers = parser.add_subparsers(dest="command", required=True)
 
